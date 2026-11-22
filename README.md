@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcp-server-email 1.13.1-3.17~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-email)
+- [mcprack-mcp-server-email 1.13.1-3.17~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-email)
 - [mcprack 1.8.0-1.165~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [abraflexi-clientzone 2.11.0.50~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
 - [abraflexi-clientzone-ipex 2.11.0.50~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-ipex)
-- [abraflexi-clientzone-spojenet 2.11.0.50~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-spojenet)
-- [abraflexi-clientzone-subreg 2.11.0.50~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-subreg)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
