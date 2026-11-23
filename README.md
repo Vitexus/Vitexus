@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [abraflexi-clientzone 2.11.0.51~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
-- [abraflexi-adminzone 0.3.0.2~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
-- [abraflexi-api-doc-cs 1.3.0-1.9~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
-- [abraflexi-api-doc-en 1.3.0-1.9~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
-- [abraflexi-clientzone-ipex 2.11.0.51~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-ipex)
+- [mcp-server-snipeit 2.0.2-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-snipeit)
+- [mcprack 1.8.0-1.169~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-mcp-server-snipeit 2.0.2-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-snipeit)
+- [mcp-server-unifi 0.50.2.1~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-unifi)
+- [mcp-server-ispconfig 0.3.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-ispconfig)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
