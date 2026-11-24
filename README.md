@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [ladybird 2026.47.7-1.1~trixie](https://repo.vitexsoftware.com/package.php?package=ladybird)
 - [mcp-server-snipeit 2.0.2-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-snipeit)
 - [mcprack 1.8.0-1.169~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [mcprack-mcp-server-snipeit 2.0.2-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-snipeit)
 - [mcp-server-unifi 0.50.2.1~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-unifi)
-- [mcp-server-ispconfig 0.3.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-ispconfig)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
