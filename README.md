@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [ladybird 2026.47.7-1.1~trixie](https://repo.vitexsoftware.com/package.php?package=ladybird)
-- [mcp-server-snipeit 2.0.2-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-snipeit)
-- [mcprack 1.8.0-1.169~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-mcp-server-snipeit 2.0.2-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-snipeit)
-- [mcp-server-unifi 0.50.2.1~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-unifi)
+- [multiflexi-realpad 1.0.1.7~bookworm](https://repo.vitexsoftware.com/package.php?package=multiflexi-realpad)
+- [abraflexi-api-doc-cs 1.3.0-1.9~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
+- [abraflexi-api-doc-en 1.3.0-1.9~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
+- [abraflexi-server 2022.5.5.220~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
+- [ansible-collection-vitexus-abraflexi 1.0.2.1~noble](https://repo.vitexsoftware.com/package.php?package=ansible-collection-vitexus-abraflexi)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
