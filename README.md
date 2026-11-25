@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcp-server-mastodon 1.1.0-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-mastodon)
+- [mcprack-mcp-server-mastodon 1.1.0-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-mastodon)
 - [abraflexi-clientzone 2.12.0.53~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
 - [multiflexi-eventor 0.2.3.18~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-eventor)
 - [abraflexi-clientzone-ipex 2.12.0.53~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-ipex)
-- [abraflexi-clientzone-spojenet 2.12.0.53~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-spojenet)
-- [abraflexi-clientzone-subreg 2.12.0.53~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-subreg)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
