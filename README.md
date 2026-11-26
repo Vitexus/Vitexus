@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcp-server-mastodon 1.1.0-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-mastodon)
-- [mcprack-mcp-server-mastodon 1.1.0-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-mastodon)
-- [abraflexi-clientzone 2.12.0.53~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
-- [multiflexi-eventor 0.2.3.18~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-eventor)
-- [abraflexi-clientzone-ipex 2.12.0.53~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-ipex)
+- [mcprack 1.8.0-1.171~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
+- [mcprack-mcp-server-graphiti 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-graphiti)
+- [python3-graphiti-core 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=python3-graphiti-core)
+- [python3-jiter-dbgsym 0.16.0-1.2~trixie](https://repo.vitexsoftware.com/package.php?package=python3-jiter-dbgsym)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
