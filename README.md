@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.9.0-1.172~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
-- [mcprack-mcp-server-graphiti 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-graphiti)
-- [python3-graphiti-core 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=python3-graphiti-core)
-- [python3-jiter-dbgsym 0.16.0-1.2~trixie](https://repo.vitexsoftware.com/package.php?package=python3-jiter-dbgsym)
+- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
+- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
+- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
+- [mcprack-mcp-server-graphiti 0.32.1+mcp1.1.5-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-graphiti)
+- [python3-graphiti-core 0.32.1+mcp1.1.5-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=python3-graphiti-core)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
