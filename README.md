@@ -12,7 +12,7 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.8.0-1.171~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack 1.9.0-1.172~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [mcp-server-graphiti 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
 - [mcprack-mcp-server-graphiti 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-graphiti)
 - [python3-graphiti-core 0.32.1+mcp1.1.5-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=python3-graphiti-core)
