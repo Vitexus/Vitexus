@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
-- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
-- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
-- [mcprack-mcp-server-graphiti 0.32.1+mcp1.1.5-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-graphiti)
-- [python3-graphiti-core 0.32.1+mcp1.1.5-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=python3-graphiti-core)
+- [python3-huggingface-hub 2.5.0-1.5~trixie](https://repo.vitexsoftware.com/package.php?package=python3-huggingface-hub)
+- [llama.cpp 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=llama.cpp)
+- [libllama1-dbgsym 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
+- [libllama-dev 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
+- [libllama1 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
