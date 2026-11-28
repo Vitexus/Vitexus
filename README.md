@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcprack 1.9.0-1.177~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
 - [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
-- [libllama1-dbgsym 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
-- [libllama-dev 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
-- [libllama1 1.1.0~git20261127.0.2~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1)
+- [abraflexi-paid-invoice-dispatch 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-paid-invoice-dispatch)
+- [abraflexi-revolut-statement-downloader 1.2.1.123~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-revolut-statement-downloader)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
