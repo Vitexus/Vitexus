@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.9.0-1.177~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
-- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
-- [abraflexi-paid-invoice-dispatch 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-paid-invoice-dispatch)
-- [abraflexi-revolut-statement-downloader 1.2.1.123~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-revolut-statement-downloader)
+- [mcprack 1.9.0-1.181~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-sync-cline 1.0.0-1.3~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cline)
+- [mcprack-doc 1.7.0.9~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [python3-mcprack-client 1.1.0-1.11~trixie](https://repo.vitexsoftware.com/package.php?package=python3-mcprack-client)
+- [cline-client 3.0.76.1~resolute](https://repo.vitexsoftware.com/package.php?package=cline-client)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
