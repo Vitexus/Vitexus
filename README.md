@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.9.0-1.188~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-sync-cline 1.0.0-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cline)
-- [python3-mcprack-client 1.1.0-1.12~trixie](https://repo.vitexsoftware.com/package.php?package=python3-mcprack-client)
-- [mcprack-doc 1.7.0.9~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [cline-client 3.0.76.1~resolute](https://repo.vitexsoftware.com/package.php?package=cline-client)
+- [mcprack 1.9.0-1.192~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcp-server-abraflexi 1.5.4.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-abraflexi)
+- [mcprack-mcp-server-abraflexi 1.5.4.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-abraflexi)
+- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.11~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
+- [php-vitexsoftware-multiflexi-core 2.12.0.414~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
