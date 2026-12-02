@@ -12,10 +12,10 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.9.0-1.181~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-sync-cline 1.0.0-1.3~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cline)
+- [mcprack 1.9.0-1.188~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-sync-cline 1.0.0-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cline)
+- [python3-mcprack-client 1.1.0-1.12~trixie](https://repo.vitexsoftware.com/package.php?package=python3-mcprack-client)
 - [mcprack-doc 1.7.0.9~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [python3-mcprack-client 1.1.0-1.11~trixie](https://repo.vitexsoftware.com/package.php?package=python3-mcprack-client)
 - [cline-client 3.0.76.1~resolute](https://repo.vitexsoftware.com/package.php?package=cline-client)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
