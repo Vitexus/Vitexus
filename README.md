@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.9.0-1.192~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcp-server-abraflexi 1.5.4.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-abraflexi)
-- [mcprack-mcp-server-abraflexi 1.5.4.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-abraflexi)
-- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.11~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
-- [php-vitexsoftware-multiflexi-core 2.12.0.414~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
+- [llama.cpp 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=llama.cpp)
+- [libllama1-dbgsym 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
+- [libllama-dev 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
+- [libllama1 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1)
+- [llama.cpp-dbgsym 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=llama.cpp-dbgsym)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
