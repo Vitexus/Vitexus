@@ -12,10 +12,10 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcprack 1.10.0-1.195~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [mcp-server-invokeai 1.0.2-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
 - [mcprack-mcp-server-invokeai 1.0.2-1.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
 - [abraflexi-server 2022.5.5.223~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
-- [mcprack 1.9.0-1.194~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [llama.cpp 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=llama.cpp)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
