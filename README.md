@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [abraflexi-server 2022.5.5.223~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
 - [mcprack 1.9.0-1.194~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [llama.cpp 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=llama.cpp)
 - [libllama1-dbgsym 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
 - [libllama-dev 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
-- [libllama1 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
