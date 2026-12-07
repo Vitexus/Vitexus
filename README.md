@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcprack-doc 1.7.0.11~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [multiflexi-doc 2.4.0.106~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
 - [mcprack 1.10.0-1.196~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-doc 1.7.0.10~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
 - [mcp-server-unifi 0.50.2.2~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-unifi)
 - [mcp-server-pohoda 0.1.0-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-pohoda)
-- [mcp-server-mastodon 1.1.0-1.9~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-mastodon)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
