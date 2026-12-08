@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack-doc 1.7.0.11~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [multiflexi-doc 2.4.0.106~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
-- [mcprack 1.10.0-1.196~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcp-server-unifi 0.50.2.2~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-unifi)
-- [mcp-server-pohoda 0.1.0-1.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-pohoda)
+- [mcprack 1.11.0-1.205~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [multiflexi-doc 2.4.0.109~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
+- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
+- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
+- [abraflexi-paid-invoice-dispatch 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-paid-invoice-dispatch)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
