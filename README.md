@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.11.0-1.205~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [multiflexi-doc 2.4.0.109~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
-- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
-- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
-- [abraflexi-paid-invoice-dispatch 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-paid-invoice-dispatch)
+- [mcprack 1.11.0-1.210~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-sync-cline 1.1.0-1.7~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cline)
+- [python3-mcprack-client 1.2.0-1.14~trixie](https://repo.vitexsoftware.com/package.php?package=python3-mcprack-client)
+- [php-vitexsoftware-multiflexi-core 2.13.0.415~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
+- [multiflexi-api 2.3.5.40~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-api)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
