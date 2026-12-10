@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.11.0-1.213~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-doc 1.7.0.13~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [mcprack-sync-cline 1.1.0-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cline)
-- [python3-mcprack-client 1.2.0-1.14~trixie](https://repo.vitexsoftware.com/package.php?package=python3-mcprack-client)
-- [php-vitexsoftware-multiflexi-core 2.13.0.415~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
+- [mcprack-doc-cs 1.7.0.5~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [multiflexi-doc 2.4.0.110~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
+- [mcprack-doc-en 1.7.1.16~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcprack 1.11.0-1.222~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-doc 1.7.1.16~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
