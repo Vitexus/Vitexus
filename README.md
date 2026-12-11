@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.11.0-1.224~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcp-server-zabbix 2.0.4-1.13~bookworm](https://repo.vitexsoftware.com/package.php?package=mcp-server-zabbix)
-- [mcprack-mcp-server-zabbix 2.0.4-1.13~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-zabbix)
-- [mcprack-doc-cs 1.7.0.5~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
-- [multiflexi-doc 2.4.0.110~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
+- [relate 1.0.2-1.7~noble](https://repo.vitexsoftware.com/package.php?package=relate)
+- [mcprack-mcp-server-redmine 2.18.1-3.30~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-redmine)
+- [abraflexi-server 2022.5.5.223~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
+- [libllama1-dbgsym 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
+- [libllama-dev 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
