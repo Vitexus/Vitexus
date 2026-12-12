@@ -1,31 +1,42 @@
-Date Range: 2026-11-27 to 2026-12-04
+Date Range: 2026-12-05 to 2026-12-12
 
 Weekly GitHub Commits:
 
-Repository: pohodactl
-- Merge upstream main
-
-Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
-
 Repository: spojeitisac
-- Fix POHODA desktop startup and configure all three mServers
+- pohoda admin password
 
-Run POHODA visibly in Administrator's interactive session before starting NOVAK, DARAMIS_MANAGEMENT and BEEP. Trigger startup at Administrator logon, reuse existing desktop processes and reject session-0 execution.
+Repository: v.s.cz
+- feat(mcprack): make MCPRack docs link locale-aware (vitex#303)
 
-Scope firewall access to internal sources, disable the selected conflicting TCP block, handle stopped instances without URI metadata and record startup diagnostics.
+- Update MainMenu.php, PageBottom.php, mcprack.php to link /mcprack-doc-cs/ or /mcprack-doc-en/ by locale.
+- Update debian/control to recommend mcprack-doc-cs and mcprack-doc-en.
 
-Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
-- chore(pohoda): switch mServer scheduled task to Administrator with S4U logon
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+- feat(api): add HTTPS endpoint for article import with Bearer token and rate limiting
 
-- Changed default `pohoda_mserver_task_user` from `SYSTEM` to `Administrator`
-- Added new `pohoda_mserver_task_logon_type` variable (default: `s4u`) for secure logon without stored credentials
-- Updated task creation to use the new logon type variable
-- Replaced PowerShell startup script with direct `Start-ScheduledTask` execution and 10-minute timeout validation
-- Added documentation for running under SYSTEM account when needed
-- Updated playbook to specify custom Pohoda executable path
-- chore: refactor AGENTS.md and update VS Code settings
+- Added src/api/article-import.php with Bearer token authentication, hash_equals, and HTTP status handling (405/403/413/422/429).
+- Implemented shared ArticleImporter, ArticleRequest, PdoNewsStore and NewsStore with dedup by source_url, repo allowlist from github_repos.php and HTML sanitization.
+- Replaced Anthropic with an OpenAI-compatible local LLM translator in import_releases.php.
+- Added includes/bootstrap.php so scripts run from any directory with the Debian autoloader.
+- Debian packaging: control, autoload.php, install, rules, preinst/postinst preserving the token, Apache config.
+- Added PHPUnit tests and README/WARP documentation.
 
-Repository: pohoda-raiffeisenbank
-- Merge branch 'main' of github.com:Spoje-NET/pohoda-raiffeisenbank
-- fix: add warning for OFFICE365_PATH_XML configuration when it matches OFFICE365_PATH
+Refs vitex#301
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+Repository: php-ease-twbootstrap-widgets
+- Update PHP version requirements and fix type declarations
+
+- Bump minimum required PHP version to 8.2
+- Update PHPUnit version constraints to support PHP 8.6
+- Modify type declarations to use nullable types where applicable
+- fix(debian/Jenkinsfile): clear workspace before unstash to avoid AccessDeniedException
+
+The first parallel branch reuses the SCM Checkout workspace, whose read-only .git packs cannot be overwritten by unstash. Empty the directory in place after chown.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+- chore(debian): consolidate SCM checkout and fix node scope for Publish to Aptly
+
+Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>
 
