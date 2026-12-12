@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [relate 1.0.2-1.7~noble](https://repo.vitexsoftware.com/package.php?package=relate)
-- [mcprack-mcp-server-redmine 2.18.1-3.30~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-redmine)
-- [abraflexi-server 2022.5.5.223~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
-- [libllama1-dbgsym 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
-- [libllama-dev 1.1.0~git20261127.0.3~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
+- [mcprack 1.13.0-1.230~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [godot4 4.8-1.3~resolute](https://repo.vitexsoftware.com/package.php?package=godot4)
+- [godot4-export-templates 4.8-1.3~resolute](https://repo.vitexsoftware.com/package.php?package=godot4-export-templates)
+- [php-vitexsoftware-ease-bootstrap4 1.12.0.93~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-bootstrap4)
+- [php-vitexsoftware-ease-bootstrap4-dev 1.12.0.93~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-bootstrap4-dev)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
