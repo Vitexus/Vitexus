@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [pohoda-digest 1.4.0.51~resolute](https://repo.vitexsoftware.com/package.php?package=pohoda-digest)
-- [multiflexi-pohoda-digest 1.4.0.51~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-pohoda-digest)
-- [mcprack 1.13.0-1.230~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [godot4 4.8-1.3~resolute](https://repo.vitexsoftware.com/package.php?package=godot4)
-- [godot4-export-templates 4.8-1.3~resolute](https://repo.vitexsoftware.com/package.php?package=godot4-export-templates)
+- [relate 1.0.2-1.8~noble](https://repo.vitexsoftware.com/package.php?package=relate)
+- [mcp-server-relate 1.0.2-1.8~noble](https://repo.vitexsoftware.com/package.php?package=mcp-server-relate)
+- [mcprack-mcp-server-relate 1.0.2-1.8~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-relate)
+- [relate-dbgsym 1.0.2-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=relate-dbgsym)
+- [mcprack-mcp-server-redmine 2.26.1-1.31~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-redmine)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
