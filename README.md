@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [relate 1.0.2-1.8~noble](https://repo.vitexsoftware.com/package.php?package=relate)
-- [mcp-server-relate 1.0.2-1.8~noble](https://repo.vitexsoftware.com/package.php?package=mcp-server-relate)
-- [mcprack-mcp-server-relate 1.0.2-1.8~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-relate)
-- [relate-dbgsym 1.0.2-1.8~trixie](https://repo.vitexsoftware.com/package.php?package=relate-dbgsym)
-- [mcprack-mcp-server-redmine 2.26.1-1.31~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-redmine)
+- [flexibee 2026.8.5](https://repo.vitexsoftware.com/package.php?package=flexibee)
+- [abraflexi-server 2022.5.5.224~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
+- [abraflexi-adminzone 0.5.0.3~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
+- [abraflexi-adminzone-ipex 0.5.0.3~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-ipex)
+- [abraflexi-adminzone-sledovanitv 0.5.0.3~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-sledovanitv)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
