@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [node-red-contrib-multiflexi 0.5.0.32~trixie](https://repo.vitexsoftware.com/package.php?package=node-red-contrib-multiflexi)
-- [php-vitexsoftware-multiflexi-core 2.13.0.416~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
-- [multiflexi-cli 2.5.10.287~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-cli)
-- [relate 1.0.2-1.9~noble](https://repo.vitexsoftware.com/package.php?package=relate)
-- [mcp-server-graphiti 0.32.1+mcp1.1.5-1.13~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-graphiti)
+- [abraflexi-clientzone 2.12.0.59~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
+- [abraflexi-adminzone 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
+- [abraflexi-adminzone-ipex 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-ipex)
+- [abraflexi-adminzone-sledovanitv 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-sledovanitv)
+- [abraflexi-adminzone-subreg 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-subreg)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
