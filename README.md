@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.13.0-1.232~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [abraflexi-adminzone 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
-- [abraflexi-adminzone-ipex 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-ipex)
-- [abraflexi-adminzone-sledovanitv 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-sledovanitv)
-- [abraflexi-adminzone-subreg 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-subreg)
+- [multiflexi-housekeeper 1.0.0.6~bookworm](https://repo.vitexsoftware.com/package.php?package=multiflexi-housekeeper)
+- [multiflexi 2.4.0.1350~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi)
+- [multiflexi-common 2.4.0.1350~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-common)
+- [multiflexi-api 2.3.6.42~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-api)
+- [multiflexi-zabbix 2.3.6.42~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-zabbix)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
