@@ -12,7 +12,7 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [abraflexi-clientzone 2.12.0.59~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
+- [mcprack 1.13.0-1.232~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [abraflexi-adminzone 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
 - [abraflexi-adminzone-ipex 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-ipex)
 - [abraflexi-adminzone-sledovanitv 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-sledovanitv)
