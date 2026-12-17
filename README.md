@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [multiflexi-housekeeper 1.0.0.6~bookworm](https://repo.vitexsoftware.com/package.php?package=multiflexi-housekeeper)
-- [multiflexi 2.4.0.1350~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi)
-- [multiflexi-common 2.4.0.1350~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-common)
-- [multiflexi-api 2.3.6.42~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-api)
-- [multiflexi-zabbix 2.3.6.42~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-zabbix)
+- [mcprack-mcp-server-redmine 2.26.1-1.32~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-redmine)
+- [multiflexi-doc 2.4.0.111~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
+- [php-vitexsoftware-multiflexi-core 2.14.0.419~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
+- [php-vitexsoftware-multiflexi-core-dev 2.14.0.419~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core-dev)
+- [abraflexi-adminzone 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
