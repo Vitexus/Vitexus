@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcp-server-nextcloud 0.199.4-3.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-nextcloud)
+- [mcprack-mcp-server-nextcloud 0.199.4-3.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-nextcloud)
 - [mcprack 1.13.0-1.236~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [mcprack-sync-vibe 1.1.0](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-vibe)
 - [mcp-server-abraflexi 1.5.4.10~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-abraflexi)
-- [mcprack-doc-cs 1.7.0.9~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
-- [multiflexi-doc 2.4.0.112~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-doc)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
