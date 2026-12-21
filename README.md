@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [multiflexi-semaphore 0.1.0.14~noble](https://repo.vitexsoftware.com/package.php?package=multiflexi-semaphore)
-- [abraflexi-clientzone 2.12.0.60~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone)
-- [abraflexi-clientzone-ipex 2.12.0.60~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-ipex)
-- [abraflexi-clientzone-spojenet 2.12.0.60~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-spojenet)
-- [abraflexi-clientzone-subreg 2.12.0.60~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-clientzone-subreg)
+- [php-vitexsoftware-multiflexi-core 2.14.1.423~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
+- [php-vitexsoftware-multiflexi-core-dev 2.14.1.423~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core-dev)
+- [mcprack-doc-en 1.7.1.19~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcprack-doc-cs 1.7.0.13~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack-sync-hermes 1.0.0-1.1~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-hermes)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
