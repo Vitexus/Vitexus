@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack-sync-vscode 1.0.0-1.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-vscode)
-- [mcprack-sync-hermes 1.0.1-1.3~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-hermes)
-- [mcprack-sync-cursor 1.0.0-1.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cursor)
-- [mcprack-doc-cs 1.7.0.15~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
-- [mcprack-sync-vibe 1.2.0-1](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-vibe)
+- [mcprack-doc-en 1.7.1.23~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [csas-authorize-zabbix 0.6.0.138~noble](https://repo.vitexsoftware.com/package.php?package=csas-authorize-zabbix)
+- [mcprack-doc 1.7.1.23~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [ansible-collection-vitexsoftware-mcprack 1.1.0.10~resolute](https://repo.vitexsoftware.com/package.php?package=ansible-collection-vitexsoftware-mcprack)
+- [flexibudget 1.0.0.1~bookworm](https://repo.vitexsoftware.com/package.php?package=flexibudget)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
