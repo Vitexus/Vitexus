@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [php-vitexsoftware-multiflexi-core 2.14.1.423~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
-- [php-vitexsoftware-multiflexi-core-dev 2.14.1.423~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core-dev)
-- [mcprack-doc-en 1.7.1.19~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
-- [mcprack-doc-cs 1.7.0.13~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
-- [mcprack-sync-hermes 1.0.0-1.1~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-hermes)
+- [mcprack-sync-vscode 1.0.0-1.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-vscode)
+- [mcprack-sync-hermes 1.0.1-1.3~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-hermes)
+- [mcprack-sync-cursor 1.0.0-1.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-cursor)
+- [mcprack-doc-cs 1.7.0.15~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack-sync-vibe 1.2.0-1](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-vibe)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
