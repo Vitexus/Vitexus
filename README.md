@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcp-server-grafana 2.10.0.7~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-grafana)
+- [mcprack-mcp-server-grafana 2.10.0.7~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-grafana)
 - [mcprack-doc-en 1.7.1.23~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
 - [csas-authorize-zabbix 0.6.0.138~noble](https://repo.vitexsoftware.com/package.php?package=csas-authorize-zabbix)
 - [mcprack-doc 1.7.1.23~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [ansible-collection-vitexsoftware-mcprack 1.1.0.10~resolute](https://repo.vitexsoftware.com/package.php?package=ansible-collection-vitexsoftware-mcprack)
-- [flexibudget 1.0.0.1~bookworm](https://repo.vitexsoftware.com/package.php?package=flexibudget)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
