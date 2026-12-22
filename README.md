@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcp-server-grafana 2.10.0.7~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-grafana)
-- [mcprack-mcp-server-grafana 2.10.0.7~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-grafana)
-- [mcprack-doc-en 1.7.1.23~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
-- [csas-authorize-zabbix 0.6.0.138~noble](https://repo.vitexsoftware.com/package.php?package=csas-authorize-zabbix)
-- [mcprack-doc 1.7.1.23~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [php-vitexsoftware-ease-html 2.1.0.198~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-html)
+- [php-vitexsoftware-ease-core 1.51.2.394~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-core)
+- [php-vitexsoftware-ease-html-dev 2.1.0.198~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-html-dev)
+- [php-vitexsoftware-ease-html-doc 2.1.0.198~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-html-doc)
+- [php-vitexsoftware-ease-core-dev 1.51.2.394~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-core-dev)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
