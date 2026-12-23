@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.13.0-1.253~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-sync-opencode 1.0.0-1.1~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-opencode)
+- [mcprack 1.13.0-1.255~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [mcprack-tui 0.2.0.8~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
 - [mcprack-tui-dbgsym 0.2.0.8~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui-dbgsym)
 - [mcprack-doc-en 1.7.1.28~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
-- [mcprack-doc 1.7.1.28~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
