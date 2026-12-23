@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [php-vitexsoftware-ease-html 2.1.0.198~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-html)
-- [php-vitexsoftware-ease-core 1.51.2.394~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-core)
-- [php-vitexsoftware-ease-html-dev 2.1.0.198~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-html-dev)
-- [php-vitexsoftware-ease-html-doc 2.1.0.198~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-html-doc)
-- [php-vitexsoftware-ease-core-dev 1.51.2.394~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-ease-core-dev)
+- [mcprack-doc-cs 1.7.0.17~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack 1.13.0-1.249~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-tui 0.1.0.3~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
+- [mcprack-tui-dbgsym 0.1.0.3~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui-dbgsym)
+- [multiflexi-tui-dbgsym 3.1.0.49~bookworm](https://repo.vitexsoftware.com/package.php?package=multiflexi-tui-dbgsym)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
