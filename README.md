@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.13.0-1.259~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-tui 0.3.0.10~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
-- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
-- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
-- [abraflexi-paid-invoice-dispatch 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-paid-invoice-dispatch)
+- [mcprack-tui 0.3.0.15~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
+- [mcprack-tui-dbgsym 0.3.0.15~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui-dbgsym)
+- [libtvision-widgets-dev 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=libtvision-widgets-dev)
+- [tvision-widgets-demo-dbgsym 0.1.0.1~bookworm](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo-dbgsym)
+- [tvision-widgets-l10n 0.1.0.1~resolute](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-l10n)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
