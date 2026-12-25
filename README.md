@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.14.0-1.261~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [llama.cpp 1.1.0~git20261127.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=llama.cpp)
-- [libllama1-dbgsym 1.1.0~git20261127.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1-dbgsym)
-- [libllama-dev 1.1.0~git20261127.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=libllama-dev)
-- [libllama1 1.1.0~git20261127.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=libllama1)
+- [mcprack-tui 0.3.0.16~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
+- [libtvision-widgets-dev 0.2.1.5~resolute](https://repo.vitexsoftware.com/package.php?package=libtvision-widgets-dev)
+- [tvision-widgets-demo-dbgsym 0.2.1.5~bookworm](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo-dbgsym)
+- [tvision-widgets-l10n 0.2.1.5~resolute](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-l10n)
+- [tvision-widgets-demo 0.2.1.5~resolute](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
