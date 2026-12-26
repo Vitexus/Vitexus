@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.14.0-1.265~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-tui 0.3.0.21~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
-- [libtvision-widgets-dev 0.2.2.8~resolute](https://repo.vitexsoftware.com/package.php?package=libtvision-widgets-dev)
-- [tvision-widgets-demo-dbgsym 0.2.2.8~bookworm](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo-dbgsym)
-- [tvision-widgets-l10n 0.2.2.8~resolute](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-l10n)
+- [mcprack 1.14.0-1.266~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [abraflexi-tui 1.2.0.6~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-tui)
+- [abraflexi-tui-dbgsym 1.2.0.6~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-tui-dbgsym)
+- [libtvision-widgets-dev 0.2.3.10~resolute](https://repo.vitexsoftware.com/package.php?package=libtvision-widgets-dev)
+- [tvision-widgets-demo-dbgsym 0.2.3.10~bookworm](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo-dbgsym)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
