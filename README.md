@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [cline-desktop 0.0.52.1~resolute](https://repo.vitexsoftware.com/package.php?package=cline-desktop)
-- [cline-client 3.0.76.3~resolute](https://repo.vitexsoftware.com/package.php?package=cline-client)
-- [mcp-server-sculta 0.5.1-1.1~forky](https://repo.vitexsoftware.com/package.php?package=mcp-server-sculta)
-- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
-- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
+- [mcprack 1.14.0-1.267~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [abraflexi-adminzone 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone)
+- [abraflexi-adminzone-ipex 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-ipex)
+- [abraflexi-adminzone-sledovanitv 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-sledovanitv)
+- [abraflexi-adminzone-subreg 0.5.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=abraflexi-adminzone-subreg)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
