@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.14.0-1.266~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [abraflexi-tui 1.2.0.6~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-tui)
-- [abraflexi-tui-dbgsym 1.2.0.6~bookworm](https://repo.vitexsoftware.com/package.php?package=abraflexi-tui-dbgsym)
-- [libtvision-widgets-dev 0.2.3.10~resolute](https://repo.vitexsoftware.com/package.php?package=libtvision-widgets-dev)
-- [tvision-widgets-demo-dbgsym 0.2.3.10~bookworm](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo-dbgsym)
+- [cline-desktop 0.0.52.1~resolute](https://repo.vitexsoftware.com/package.php?package=cline-desktop)
+- [cline-client 3.0.76.3~resolute](https://repo.vitexsoftware.com/package.php?package=cline-client)
+- [mcp-server-sculta 0.5.1-1.1~forky](https://repo.vitexsoftware.com/package.php?package=mcp-server-sculta)
+- [abraflexi-api-doc-cs 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-cs)
+- [abraflexi-api-doc-en 1.3.0-1.10~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-api-doc-en)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
