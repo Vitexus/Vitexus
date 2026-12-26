@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.14.0-1.264~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-doc-en 1.7.1.30~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
-- [mcprack-doc-cs 1.7.0.21~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
-- [mcprack-doc 1.7.1.30~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [php-vitexsoftware-multiflexi-core 2.14.2.424~resolute](https://repo.vitexsoftware.com/package.php?package=php-vitexsoftware-multiflexi-core)
+- [mcprack 1.14.0-1.265~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-tui 0.3.0.21~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
+- [libtvision-widgets-dev 0.2.2.8~resolute](https://repo.vitexsoftware.com/package.php?package=libtvision-widgets-dev)
+- [tvision-widgets-demo-dbgsym 0.2.2.8~bookworm](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-demo-dbgsym)
+- [tvision-widgets-l10n 0.2.2.8~resolute](https://repo.vitexsoftware.com/package.php?package=tvision-widgets-l10n)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
