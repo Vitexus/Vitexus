@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
+- [mcp-server-invokeai 1.0.2-1.16~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
+- [mcprack-mcp-server-invokeai 1.0.2-1.16~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
 - [ishtaria-client 0.6.5.18~resolute](https://repo.vitexsoftware.com/package.php?package=ishtaria-client)
 - [ishtaria-client-web 0.6.5.18~resolute](https://repo.vitexsoftware.com/package.php?package=ishtaria-client-web)
 - [abraflexi-changes-processor 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor)
-- [abraflexi-changes-processor-api 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-api)
-- [abraflexi-changes-processor-mysql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-mysql)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
