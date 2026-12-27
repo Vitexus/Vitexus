@@ -12,8 +12,8 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [ishtaria-client 0.6.5.17~resolute](https://repo.vitexsoftware.com/package.php?package=ishtaria-client)
-- [ishtaria-client-web 0.6.5.17~resolute](https://repo.vitexsoftware.com/package.php?package=ishtaria-client-web)
+- [ishtaria-client 0.6.5.18~resolute](https://repo.vitexsoftware.com/package.php?package=ishtaria-client)
+- [ishtaria-client-web 0.6.5.18~resolute](https://repo.vitexsoftware.com/package.php?package=ishtaria-client-web)
 - [abraflexi-changes-processor 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor)
 - [abraflexi-changes-processor-api 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-api)
 - [abraflexi-changes-processor-mysql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-mysql)
