@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcp-server-invokeai 1.0.2-1.27~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
-- [abraflexi-server 2022.5.5.227~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
-- [mcprack-mcp-server-invokeai 1.0.2-1.27~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
-- [mcprack 1.14.0-1.270~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [abraflexi-changes-processor-api 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-api)
+- [abraflexi-server 2022.5.5.228~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
+- [mcp-server-invokeai 1.0.2-1.30~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
+- [mcprack-mcp-server-invokeai 1.0.2-1.30~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
+- [mcprack 1.14.0-1.272~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [vaultwarden-dbgsym 1.37.3-1.7~trixie](https://repo.vitexsoftware.com/package.php?package=vaultwarden-dbgsym)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
