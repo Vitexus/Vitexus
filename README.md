@@ -12,7 +12,7 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcp-server-invokeai 1.0.2-1.31~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
+- [mcprack 1.14.0-1.278~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
 - [abraflexi-changes-processor-api 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-api)
 - [abraflexi-changes-processor 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor)
 - [abraflexi-changes-processor-mysql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-mysql)
