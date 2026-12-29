@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [vaultwarden-dbgsym 1.38.0+git20261227-1.9~forky](https://repo.vitexsoftware.com/package.php?package=vaultwarden-dbgsym)
-- [abraflexi-server 2022.5.5.228~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
-- [mcp-server-invokeai 1.0.2-1.30~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
-- [mcprack-mcp-server-invokeai 1.0.2-1.30~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
-- [mcprack 1.14.0-1.272~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcp-server-invokeai 1.0.2-1.31~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
+- [abraflexi-changes-processor-api 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-api)
+- [abraflexi-changes-processor 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor)
+- [abraflexi-changes-processor-mysql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-mysql)
+- [abraflexi-changes-processor-pgsql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-pgsql)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
