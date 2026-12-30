@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack 1.14.0-1.278~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [abraflexi-changes-processor-api 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-api)
-- [abraflexi-changes-processor 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor)
-- [abraflexi-changes-processor-mysql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-mysql)
-- [abraflexi-changes-processor-pgsql 0.2.0.103~noble](https://repo.vitexsoftware.com/package.php?package=abraflexi-changes-processor-pgsql)
+- [mcprack-doc-en 1.7.1.32~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcprack-doc-cs 1.7.0.23~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack 1.14.0-1.281~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-doc 1.7.1.32~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [abraflexi-server 2022.5.5.229~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
