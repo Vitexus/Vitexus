@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [pavouk 0.2.1-1.1~resolute](https://repo.vitexsoftware.com/package.php?package=pavouk)
-- [mcprack-doc-en 1.7.1.33~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
-- [mcprack-doc-cs 1.7.0.24~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
-- [pavouk-dbgsym 0.2.1-1.1~bookworm](https://repo.vitexsoftware.com/package.php?package=pavouk-dbgsym)
-- [mcprack 1.14.0-1.282~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [abraflexi-server 2022.5.5.230~resolute](https://repo.vitexsoftware.com/package.php?package=abraflexi-server)
+- [mcprack-doc-en 1.7.1.34~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcprack-doc-cs 1.7.0.25~noble](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack 1.14.0-1.283~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcp-server-multiflexi 0.3.8-1.11~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-multiflexi)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
