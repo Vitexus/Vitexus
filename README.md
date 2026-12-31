@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [multiflexi-semaphore 0.1.2.18~bookworm](https://repo.vitexsoftware.com/package.php?package=multiflexi-semaphore)
-- [mcp-server-bgmusic 0.1.0.4~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-bgmusic)
-- [csas-pohoda 0.3.0.11~bookworm](https://repo.vitexsoftware.com/package.php?package=csas-pohoda)
-- [php-opis-uri 1.1.0-1.6~resolute](https://repo.vitexsoftware.com/package.php?package=php-opis-uri)
-- [mcp-server-datetime 0.1.0.5~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-datetime)
+- [mcprack-doc-en 1.7.1.36~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcprack 1.15.0-1.289~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-doc 1.7.1.36~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [multiflexi-tui 3.1.0.52~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-tui)
+- [mcp-server-rea 7.2.0.1~forky](https://repo.vitexsoftware.com/package.php?package=mcp-server-rea)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
