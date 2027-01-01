@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack-doc-en 1.7.1.36~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
-- [mcprack 1.15.0-1.289~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-doc 1.7.1.36~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
-- [multiflexi-tui 3.1.0.52~resolute](https://repo.vitexsoftware.com/package.php?package=multiflexi-tui)
-- [mcp-server-rea 7.2.0.1~forky](https://repo.vitexsoftware.com/package.php?package=mcp-server-rea)
+- [mcp-server-invokeai 1.0.2-1.32~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
+- [mcprack 1.15.0-1.294~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
+- [mcprack-doc-en 1.7.1.38~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcprack-doc-cs 1.7.0.28~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack-mcp-server-invokeai 1.0.2-1.32~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
