@@ -12,11 +12,11 @@ Or support me on https://www.patreon.com/VitexSoftware
 
 ### Latest Debian Packages
 <!-- DEBIAN-PACKAGES-LIST:START -->
-- [mcprack-tui 0.3.0.25~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-tui)
-- [mcprack 1.15.0-1.298~forky](https://repo.vitexsoftware.com/package.php?package=mcprack)
-- [mcprack-sync-claude 1.1.0-1.14~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-sync-claude)
-- [mcprack-tui-dbgsym 0.3.0.25~bookworm](https://repo.vitexsoftware.com/package.php?package=mcprack-tui-dbgsym)
-- [tvterm-core-dev 0~git20260814.210eb23.5~resolute](https://repo.vitexsoftware.com/package.php?package=tvterm-core-dev)
+- [mcprack-doc-en 1.7.1.41~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-en)
+- [mcp-server-invokeai 1.0.2-1.35~trixie](https://repo.vitexsoftware.com/package.php?package=mcp-server-invokeai)
+- [mcprack-doc-cs 1.7.0.31~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc-cs)
+- [mcprack-doc 1.7.1.41~resolute](https://repo.vitexsoftware.com/package.php?package=mcprack-doc)
+- [mcprack-mcp-server-invokeai 1.0.2-1.35~trixie](https://repo.vitexsoftware.com/package.php?package=mcprack-mcp-server-invokeai)
 <!-- DEBIAN-PACKAGES-LIST:END -->
 
 
